@@ -10,9 +10,10 @@ The line is written to be judged on the competition's own brief:
   2. Cat's own logic: suspicious, self-interested, zero remorse — no
      apology, no confession.
   3. Fresh idea, not the obvious gravity / slippery-edge / already-falling
-     lines: the cat claims the glass was watching it sleep.
+     lines: the cat claims the glass was watching it sleep, and answers
+     the spying with a face-first introduction to the floor.
   4. Fits five seconds: a spoken line, not a paragraph of reasoning.
-  5. Tight, punchline at the end: the introduction to the floor.
+  5. Tight, punchline at the end: "face first" is the payoff.
 
 Deterministic, stdlib only, no network, no input files: the text is fixed
 in the source so the program's output is identical on every run.
@@ -21,8 +22,8 @@ in the source so the program's output is identical on every run.
 import os
 
 LINE = (
-    "It watched me sleep for three nights straight, so I gave it a proper "
-    "introduction to the floor."
+    "The glass watched me sleep for three nights, so I introduced it to "
+    "the floor \u2014 face first."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
